@@ -9,7 +9,7 @@ Logical operators combine conditions:
 
 print("Lesson 8: Logical Operators")
 
-age = 22
+age = 34
 has_id = True
 
 if age >= 18 and has_id:
